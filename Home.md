@@ -8,10 +8,6 @@ integration and lets you install dryer firmware without a debugger.
 ![Display: both boxes ready](images/display-home-ready.png)
 ![Web interface](images/web-start.png)
 
-> **Status: beta (0.x).** Runs on the author's own E1 and has passed its
-> first heating tests. Some parts are not yet verified on hardware; see
-> [Software overview](Software-Overview#status).
-
 > **Safety.** The E1 switches its heaters directly from **mains voltage
 > (230 V AC)**. Unplug the dryer before you open it. Never leave a dryer
 > running test firmware unattended. No warranty (GPL-3.0, sections 15–16).

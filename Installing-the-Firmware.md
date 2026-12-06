@@ -3,12 +3,12 @@
 > **Make a full backup first.** It contains the original bootloader and
 > firmware and is the only way back. Keep a copy on a second drive.
 
-| Path | State | Needs |
+| Path | Notes | Needs |
 |---|---|---|
-| [Via the WiFi module](#via-the-wifi-module) | **used on the author's device**, recommended | the [WiFi module](WiFi-Module) |
+| [Via the WiFi module](#via-the-wifi-module) | **recommended** | the [WiFi module](WiFi-Module) |
 | [ST-Link (SWD)](#st-link-swd) | tools with mandatory backup | ST-Link V2, OpenOCD |
-| [USB stick with `update.GZH`](#usb-stick-not-yet-confirmed) | prepared, **not yet confirmed on a device** | USB stick |
-| [Own bootloader with `E1_FW.BIN`](#own-bootloader-optional) | implemented, **not yet tested on a device** | one of the above first |
+| [USB stick with `update.GZH`](#usb-stick-not-tested-on-a-device) | format verified, **not tested on a device** | USB stick |
+| [Own bootloader with `E1_FW.BIN`](#own-bootloader-optional) | **not tested on a device** | one of the above first |
 
 Which file: with the WiFi module always the **full** variant
 `firmware/build/arm-voll/e1_firmware.bin`. The compact variant needs its
@@ -100,7 +100,7 @@ USB-UART adapter on the header (`TX`/`RX`, 3.3 V, 115200 baud):
 python3 -I firmware/ressourcen/installiere_sprachen.py /dev/ttyUSB0 firmware/build/sprachpaket.bin
 ```
 
-## USB stick (not yet confirmed)
+## USB stick (not tested on a device)
 
 `firmware/build/arm-boot/update.GZH` is the compact variant packed in
 the original update format. The original bootloader looks for `update.GZH`
@@ -110,13 +110,13 @@ update*). Back to the original works the same way with an original
 `update.GZH`.
 
 The format is verified against three original updates, but this path has
-**not yet been confirmed on a device**.
+**not been tested on a device**.
 
 ## Own bootloader (optional)
 
 `firmware/boot/` contains a replacement for the Chitu bootloader that
 updates from `E1_FW.BIN` on a USB stick and can take the full variant. It is
-implemented and tested in emulation, **not on a device**. Install it only if
+tested in emulation, **not on a device**. Install it only if
 you have a working recovery path (WiFi module or ST-Link). Details are in
 `firmware/boot/README.md` (German).
 

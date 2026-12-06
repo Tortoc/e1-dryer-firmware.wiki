@@ -60,7 +60,8 @@ display, in the web interface or via MQTT.
 
 Touch interface in 14 languages: German, English, French, Spanish, Italian,
 Portuguese, Turkish, Czech, Polish, Ukrainian, Greek, and in the *full*
-build also Simplified Chinese, Japanese and Korean.
+build also Simplified Chinese, Japanese and Korean. The CJK translations are
+machine-made; corrections by native speakers are welcome.
 
 | | |
 |---|---|
@@ -106,14 +107,3 @@ which stays on the chip.
   online within 2 minutes, it rolls back to the previous one.
 
 Details: [WiFi module](WiFi-Module), [Web interface](Web-Interface).
-
-## Status
-
-Verified on hardware: display, touch, sensors, fans, heating with setpoint
-ramp (50 °C: 1.1 °C overshoot, ±0.3 °C steady state), box-removal stop,
-settings storage, WiFi module with web interface and firmware installation.
-
-Not yet verified: controller and protection parameters over the full range
-up to 80 °C, own bootloader, USB-stick update, LEDs, whether the heaters
-have thermal fuses. The CJK translations are machine-made and need review
-by native speakers.
