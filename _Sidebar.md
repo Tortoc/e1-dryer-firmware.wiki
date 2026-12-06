@@ -14,4 +14,6 @@
 - [Building from source](Building-from-Source)
 - [Debugging and troubleshooting](Debugging-and-Troubleshooting)
 
+- [Contributing](https://github.com/Tortoc/e1-dryer-firmware/blob/main/CONTRIBUTING.md)
+
 [Source code](https://github.com/Tortoc/e1-dryer-firmware)
