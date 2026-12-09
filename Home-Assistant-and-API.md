@@ -70,10 +70,10 @@ JSON unless noted. Errors come back as `{"ok":false,"fehler":"<reason>"}`.
 | Method and path | Body | Purpose |
 |---|---|---|
 | `GET /api/status` | | full status, see below |
-| `POST /api/befehl` | `{"befehl":"start","box":1,"temp":60,"min":240}` | `start` (needs `temp` and `min`), `pause`, `weiter`, `stopp`, `quittieren` |
+| `POST /api/befehl` | `{"befehl":"start","box":1,"temp":60,"min":240}` | `start` (needs `temp` and `min`; `"einheit":"f"` for `temp` in °F), `pause`, `weiter`, `stopp`, `quittieren` |
 | `GET /api/sprachen` | | available display languages, e.g. `{"sprachen":["de","en",…]}` |
 | `POST /api/sprache` | `{"sprache":"en"}` | set the display language |
-| `POST /api/einstellung` | `{"name":"einheit","wert":"f"}` | `silent` 0/1, `box` 0/1, `display` 0/1/5/10/30, `einheit` c/f |
+| `POST /api/einstellung` | `{"name":"einheit","wert":"f"}` | `silent` 0/1, `box` 0/1, `display` 0/1/5/10/30, `einheit` c/f, `tempschritt` 1/5, `zeitschritt` 10/30 |
 
 Example:
 
@@ -89,18 +89,19 @@ curl -s -X POST -d '{"befehl":"start","box":1,"temp":50,"min":360}' http://<modu
   "verbunden": true,
   "boxen": [
     {"zustand": "trocknen", "fehler": 0, "soll": 60, "ist": 59.8, "rf": 9.5,
-     "rest_min": 200, "leistung": 31, "luefter": 100, "box": true},
+     "rest_min": 200, "rest_s": 11975, "leistung": 31, "luefter": 100, "box": true},
     {"zustand": "bereit", "fehler": 0, "soll": 0, "ist": 22.1, "rf": 47.0,
-     "rest_min": 0, "leistung": 0, "luefter": 0, "box": true}
+     "rest_min": 0, "rest_s": 0, "leistung": 0, "luefter": 0, "box": true}
   ],
   "kuehler": true,
   "wlan": {"verbunden": true, "ssid": "HomeNetwork", "ip": "192.168.1.50", "hotspot": false},
   "e1_update": {"aktiv": false, "aktion": "installieren", "schritt": "Fertig", "prozent": 100,
-                "fehler": false, "e1_version": "0.20.3"},
+                "fehler": false, "e1_version": "0.21.0"},
   "mqtt": true,
-  "version": "0.20.3",
+  "version": "0.21.0",
   "sprache": "en",
   "geraet": {"silent": false, "box_erkennung": true, "display_aus": 5, "fahrenheit": false,
+             "temp_schritt": 5, "zeit_schritt": 30,
              "vorgabe": [{"soll": 60, "dauer": 240}, {"soll": 50, "dauer": 360}]}
 }
 ```
@@ -114,7 +115,7 @@ curl -s -X POST -d '{"befehl":"start","box":1,"temp":50,"min":360}' http://<modu
 | `leistung`, `luefter` | heater power and chamber fan (%) |
 | `box` | box detected |
 | `kuehler` | heatsink fan on |
-| `geraet` | dryer settings; `null` with dryer firmware older than 0.20.0 |
+| `geraet` | dryer settings; `null` with dryer firmware older than 0.20.0; `temp_schritt` (1/5) and `zeit_schritt` (10/30 min) from 0.21.0 |
 
 ### Module and firmware
 

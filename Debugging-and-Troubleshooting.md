@@ -12,7 +12,7 @@
 
 ## Diagnostics page
 
-On the display: System → page 2 → **long press** on the firmware line
+On the display: System → page 3 → **long press** on the firmware line
 (only when no box is drying).
 
 ![Diagnostics](images/display-diagnostics.png)
@@ -44,13 +44,14 @@ while an adapter is connected.
 | `status` (also `M105`) | readings and state of both boxes |
 | `diag` | hardware and sensor diagnostics (same as the page) |
 | `touch` | raw touch values |
-| `start 1\|2 <°C> <min>` | start a box, with the same checks as the display |
+| `start 1\|2 <°C> <min>` | start a box, with the same checks as the display; Fahrenheit with `f`, e.g. `start 1 110f 240` |
 | `pause 1\|2`, `weiter 1\|2`, `stopp 1\|2`, `quittieren 1\|2` | pause, resume, stop, acknowledge an error |
 | `st` | machine-readable status (`@G` and `@S` lines) |
 | `test an\|aus` | test mode: heaters locked |
 | `ausgang PB10\|PB12\|PB13\|PB14 an\|aus` | switch an output (test mode only) |
 | `sprache [<code>]`, `sprachen` | show or set the display language |
-| `einstellung [<name> <value>]` | `silent 0\|1`, `box 0\|1`, `display 0\|1\|5\|10\|30`, `einheit c\|f` |
+| `einstellung [<name> <value>]` | `silent 0\|1`, `box 0\|1`, `display 0\|1\|5\|10\|30`, `einheit c\|f`, `tempschritt 1\|5`, `zeitschritt 10\|30` |
+| `wlan [hotspot] <IP>\|-` | address of the Wi-Fi module for the System page (sent by the module every 10 s; `wlan` alone shows it) |
 | `bild` | check the firmware image in flash (length, CRC) |
 | `neustart` | restart |
 | `version`, `hilfe` | version, help |
@@ -62,13 +63,13 @@ command.
 ### Machine-readable status
 
 ```
-@G sp=en si=0 be=1 da=5 fa=0 v1=6000,240 v2=5000,360
+@G sp=en si=0 be=1 da=5 fa=0 ts=5 zs=30 v1=6000,240 v2=5000,360
 @S1 z=trocknen f=0 soll=6000 ist=5980 rf=950 rest=12000 p=310 l=100 box=1 kl=1
 ```
 
 | Field | Meaning |
 |---|---|
-| `sp si be da fa` | language, silent, box detection, screen off (min), Fahrenheit |
+| `sp si be da fa ts zs` | language, silent, box detection, screen off (min), Fahrenheit, temperature step (1 = fine, 5 = coarse), time step (min) |
 | `v1`, `v2` | stored target (1/100 °C) and duration (min) per box |
 | `z` | state: `bereit`, `trocknen`, `pause`, `fertig`, `fehler` |
 | `f` | error code, see below |

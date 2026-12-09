@@ -16,8 +16,13 @@ One card per box, like the display:
 - for an idle box: **preset**, target temperature and duration, then
   *Start*, *Pause* and *Stop*.
 
-The preset list matches the display. The values start with the dryer's own
-setting for that box and follow it when you change it on the display.
+The preset list matches the display; changed values show *Custom*. Click a
+value to type it in, like the keypad on the display: the old value is
+selected and replaced, a value out of range turns red and is not taken
+(temperature 35–80 °C or 95–176 °F, duration as h:mm or whole hours up to
+99:59). Enter or clicking elsewhere applies it, Esc discards it. The values
+start with the dryer's own setting for that box and follow it when you
+change it on the display.
 Temperatures use the dryer's unit (°C or °F).
 
 Top right: dryer connection, WiFi state and IP address, and the gear for
@@ -59,8 +64,10 @@ Error reasons reported by the module or dryer stay in German.
 
 ### System
 
-The same settings as on the display's System page: silent mode, box
-detection, screen timeout, temperature unit. They are stored on the dryer.
+The same settings as on the display's System page, in the same order:
+temperature unit, temperature step (5 or 1 °C, in Fahrenheit 10 or 5 °F)
+and time step (30 or 10 min) for the −/+ buttons on the display and in the
+web interface, then screen timeout, silent mode and box detection. They are stored on the dryer.
 
 ![System page](images/web-system.png)
 

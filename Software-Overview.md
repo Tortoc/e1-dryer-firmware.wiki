@@ -65,9 +65,10 @@ machine-made; corrections by native speakers are welcome.
 
 | | |
 |---|---|
-| ![Home, drying](images/display-home-drying.png) Home: both boxes, tap a box to change its settings. | ![Adjust](images/display-adjust.png) Large −/+ buttons (the resistive touch handles swipes poorly). |
-| ![Presets](images/display-presets.png) Filament presets set the target and time of one or both boxes. | ![Stop dialog](images/display-stop-dialog.png) Start, pause and stop ask which box. |
-| ![System 1](images/display-system-1.png) Silent mode, box detection, screen timeout, °C/°F. | ![System 2](images/display-system-2.png) Language, time format, firmware update, touch calibration. |
+| ![Home, drying](images/display-home-drying.png) Home: both boxes across the full width, hold a box to change its settings; below start, pause, stop and the System page. | ![Adjust](images/display-adjust.png) Preset with ‹ › (shows “Custom” once the values differ), large −/+ buttons (the resistive touch handles swipes poorly). |
+| ![Keypad](images/display-keypad.png) Tap a value to type it in; the old value is highlighted and replaced by the first digit; a value out of range turns red. | ![Stop dialog](images/display-stop-dialog.png) Tap a box to select it (blue frame): start, pause and stop then act on it directly. Without a selection, or when held, they ask which box. |
+| ![System 1](images/display-system-1.png) °C/°F, temperature step 5 or 1 °C (10 or 5 °F), time step 30 or 10 min. | ![System 2](images/display-system-2.png) Language, screen timeout, silent mode, box detection. |
+| ![System 3](images/display-system-3.png) Firmware update, touch calibration, address of the Wi-Fi module, version. The house button returns to the home screen. | |
 | ![Sensor error](images/display-error-sensor.png) Errors must be acknowledged. | ![Box removed](images/display-box-removed.png) Removing a box ends its run. |
 
 Presets: PLA/PVA 50 °C · 6 h, PETG/TPU 60 °C · 6 h, ABS/ASA 80 °C · 4 h,
