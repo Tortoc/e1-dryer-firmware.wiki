@@ -12,6 +12,11 @@ integration and lets you install dryer firmware without a debugger.
 > (230 V AC)**. Unplug the dryer before you open it. Never leave a dryer
 > running test firmware unattended. No warranty (GPL-3.0, sections 15–16).
 
+> **Disclaimer.** Any modification of your dryer is done entirely **at your
+> own risk and responsibility**. The authors and contributors accept **no
+> liability** for damage to the device, other property, injury, fire or data
+> loss, or for any lost warranty.
+
 This project is not affiliated with Chitu Systems. The original firmware is
 not included.
 

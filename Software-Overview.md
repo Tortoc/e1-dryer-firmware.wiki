@@ -30,6 +30,11 @@ Both boxes are controlled independently. A box is in one of these states:
   from the current chamber temperature, which protects the filament.
 - **Burst-fire triac control** (whole mains cycles, sigma-delta).
 - Target 35–80 °C in 1 °C steps, duration up to 99 h 59 min.
+- **Changing a running run:** tap the pencil on the box (or hold the box)
+  and press *Apply*. Target and
+  time take effect at once (also while paused); the time becomes the new
+  remaining time. After a run has finished, *Apply* sets the box back to
+  Ready with the new values.
 
 ### Protection
 
@@ -65,9 +70,9 @@ machine-made; corrections by native speakers are welcome.
 
 | | |
 |---|---|
-| ![Home, drying](images/display-home-drying.png) Home: both boxes across the full width, hold a box to change its settings; below start, pause, stop and the System page. | ![Adjust](images/display-adjust.png) Preset with ‹ › (shows “Custom” once the values differ), large −/+ buttons (the resistive touch handles swipes poorly). |
+| ![Home, drying](images/display-home-drying.png) Home: both boxes across the full width, the pencil button (or holding a box) changes its settings; below start, pause, stop and the System page. | ![Adjust](images/display-adjust.png) Preset with ‹ › (shows “Custom” once the values differ), large −/+ buttons (the resistive touch handles swipes poorly). |
 | ![Keypad](images/display-keypad.png) Tap a value to type it in; the old value is highlighted and replaced by the first digit; a value out of range turns red. | ![Stop dialog](images/display-stop-dialog.png) Tap a box to select it (blue frame): start, pause and stop then act on it directly. Without a selection, or when held, they ask which box. |
-| ![System 1](images/display-system-1.png) °C/°F, temperature step 5 or 1 °C (10 or 5 °F), time step 30 or 10 min. | ![System 2](images/display-system-2.png) Language, screen timeout, silent mode, box detection. |
+| ![System 1](images/display-system-1.png) *Temperature & time* with *Box 1*/*Box 2* opens the settings of that box; °C/°F, temperature step 5 or 1 °C (10 or 5 °F), time step 30 or 10 min. | ![System 2](images/display-system-2.png) Language, screen timeout, silent mode, box detection. |
 | ![System 3](images/display-system-3.png) Firmware update, touch calibration, address of the Wi-Fi module, version. The house button returns to the home screen. | |
 | ![Sensor error](images/display-error-sensor.png) Errors must be acknowledged. | ![Box removed](images/display-box-removed.png) Removing a box ends its run. |
 
