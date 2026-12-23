@@ -22,7 +22,7 @@ and `RST` lines. All safety logic stays on the STM32.
 
 | Part | Notes |
 |---|---|
-| Waveshare **ESP32-S3-Zero** | ESP32-S3FH4R2, 4 MB flash, 2 MB PSRAM. Other ESP32-S3 boards work if you adapt the GPIOs, but the pictures here show the Zero. |
+| Waveshare **ESP32-S3-Zero** | ESP32-S3FH4R2, 4 MB flash, 2 MB PSRAM. Other ESP32-S3 boards work if you adapt the GPIOs, but the pictures here show the Zero. A user reports that a Seeed Studio **XIAO ESP32S3** works without firmware changes: wire it to the same GPIO numbers (GPIO4 = D3, GPIO5 = D4, GPIO6 = D5, GPIO7 = D8). |
 | **Fixed 5 V** step-down converter, 12 V → 5 V, ≥ 1 A | e.g. Mini560 (5 V version). Adjustable ones (Mini-360) only if you set and **measure** 5 V first. Mini560 boards look the same in 3.3/5/9/12 V: measure before you install. |
 | 7 wires | 5 for the header (Dupont female for the header pins), 2 for power. Ferrules for the screw terminal. |
 | USB-C cable and a PC | for the first flash of the ESP |
